@@ -1,0 +1,84 @@
+.site-header {
+  transition: transform 0.22s ease;
+}
+.site-header.is-hidden {
+  transform: translateY(-110%);
+}
+.site-header:focus-within {
+  transform: translateY(0);
+}
+.button,
+.main-nav a,
+.card,
+.text-link,
+.social-item {
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+.button:hover,
+.social-item[href]:hover {
+  background: rgb(233 221 204 / 0.5);
+  border-color: var(--accent);
+}
+.button:hover .arrow {
+  transform: translate(3px, -1px);
+}
+.arrow,
+.menu-toggle span {
+  transition: transform 0.2s ease;
+}
+.interest-card:hover,
+.project-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgb(67 59 51 / 0.035);
+}
+.role-text {
+  transition:
+    opacity 0.18s ease,
+    transform 0.18s ease;
+}
+.role-text.is-changing {
+  opacity: 0;
+  transform: translateY(5px);
+}
+.skill-detail {
+  transition: opacity 0.18s ease;
+}
+@keyframes reveal {
+  from {
+    opacity: 0.35;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.reveal-enter {
+  animation: reveal 0.45s ease both;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .site-header.is-hidden {
+    transform: none;
+  }
+  .role-text.is-changing {
+    opacity: 1;
+    transform: none;
+  }
+  .interest-card:hover,
+  .project-card:hover {
+    transform: none;
+  }
+}

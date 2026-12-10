@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#F8F4EB" />
+    <title>Odosa Enaruero — Full-Stack Developer &amp; Entrepreneur | odena.dev</title>
+    <meta
+      name="description"
+      content="The personal portfolio of Odosa Enaruero: software development, entrepreneurship, selected projects and the journey of building Kentara Technologies."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Odosa Enaruero | odena.dev" />
+    <meta
+      property="og:description"
+      content="Full-stack development, entrepreneurship and the journey of building Kentara Technologies."
+    />
+    <link rel="canonical" href="https://byodena.dev/" />
+    <meta property="og:url" content="https://byodena.dev/" />
+    <meta property="og:image" content="https://byodena.dev/assets/images/social-preview.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Odosa Enaruero — Full-Stack Developer, Entrepreneur and Founder of Kentara. odena.dev"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Odosa Enaruero | odena.dev" />
+    <meta
+      name="twitter:description"
+      content="Full-stack development, entrepreneurship and the journey of building Kentara Technologies."
+    />
+    <meta name="twitter:image" content="https://byodena.dev/assets/images/social-preview.png" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="assets/fonts/space-grotesk.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin=""
+    />
+    <link rel="preload" href="assets/fonts/dm-sans.ttf" as="font" type="font/ttf" crossorigin="" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <script type="module" src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="wordmark" aria-label="odena.dev home">odena<span>.dev</span></a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="main-nav"
+          hidden=""
+        >
+          <span></span><span></span>
+        </button>
+        <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#connect">Connect</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="hero" id="home" aria-labelledby="hero-name">
+        <div class="container hero-grid">
+          <div class="portrait-frame" id="portrait">
+            <span class="portrait-decor decor-curve" aria-hidden="true"></span>
+            <span class="portrait-decor decor-dots" aria-hidden="true"></span>
+            <span class="portrait-decor decor-circle" aria-hidden="true"></span>
+            <span class="portrait-decor decor-strokes" aria-hidden="true"></span>
+            <img
+              src="assets/images/portrait/odosa.webp"
+              alt="Odosa Enaruero"
+              width="600"
+              height="600"
+              loading="eager"
+              decoding="async"
+              fetchpriority="high"
+            />
+          </div>
+          <div class="hero-copy">
+            <span class="greeting">Hello, I'm</span>
+            <h1 id="hero-name">Odosa Enaruero</h1>
+            <div class="title-row">
+              <span class="sr-only" id="roles-accessible"
+                >Full-Stack Developer, Entrepreneur, Founder of Kentara</span
+              >
+              <span class="role-text" id="role-text" aria-hidden="true">Full-Stack Developer</span>
+              <button
+                class="motion-toggle"
+                id="motion-toggle"
+                type="button"
+                aria-label="Pause title animation"
+                hidden=""
+              >
+                <span aria-hidden="true">Ⅱ</span>
+              </button>
+            </div>
+            <div class="actions hero-actions">
+              <a class="button" href="#connect"
+                >Let's Connect <span class="arrow" aria-hidden="true">↗</span></a
+              ><a class="button" href="#projects"
+                >Explore Projects <span class="arrow" aria-hidden="true">↓</span></a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section about container" id="about" aria-labelledby="about-title">
+        <div class="about-layout">
+          <div>
+            <span class="eyebrow">01 / About me</span>
+            <h2 id="about-title">Software, business<br />and a little life.</h2>
+          </div>
+          <p class="about-story" id="about-story">
+            I'm Odosa, a Software Engineering student and full-stack developer working across
+            frontend and backend development. I enjoy building software and exploring the business
+            behind it. Alongside developing projects, I'm growing Kentara Technologies and starting
+            to document my technology and everyday life through vlogs.
+          </p>
+        </div>
+        <div class="interest-grid" id="interests">
+          <article class="card interest-card">
+            <span class="interest-symbol" aria-hidden="true">&lt;/&gt;</span>
+            <h3>Software</h3>
+            <p>Building software and learning through projects.</p>
+          </article>
+          <article class="card interest-card">
+            <span class="interest-symbol" aria-hidden="true">↗</span>
+            <h3>Entrepreneurship</h3>
+            <p>Exploring the business behind the software.</p>
+          </article>
+          <article class="card interest-card">
+            <span class="interest-symbol" aria-hidden="true">▷</span>
+            <h3>Tech &amp; Life Vlogging</h3>
+            <p>Starting to document technology and everyday life.</p>
+          </article>
+        </div>
+      </section>
+      <section class="section container" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">02 / Selected projects</span>
+            <h2 id="projects-title">A selection of my work.</h2>
+          </div>
+          <p>From restaurant workflows to everyday services.</p>
+        </div>
+        <div class="project-list" id="project-list">
+          <article class="card project-card">
+            <div class="project-media project-brand project-brand-sakomoto">
+              <img
+                src="assets/images/projects/Sakamoto-logo.webp"
+                alt="Sakamoto brand artwork"
+                width="800"
+                height="552"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="project-copy">
+              <span class="eyebrow">Restaurant food ordering platform</span>
+              <h3>Sakamoto</h3>
+              <p>A food-ordering project for the restaurant experience.</p>
+              <p class="project-status">In development</p>
+              <p class="stack">
+                Planned stack: React · Vite · JavaScript · CSS · Node.js · Express · MongoDB ·
+                Paystack · Brevo · Vercel
+              </p>
+              <p>Full-Stack Developer</p>
+              <div class="actions">
+                <a
+                  class="text-link"
+                  href="https://sakomoto-project-niit.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Visit Sakamoto website"
+                  >Visit website ↗</a
+                ><a
+                  class="text-link"
+                  href="https://github.com/odena-dev/Sakomoto-Project"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View Sakamoto source"
+                  >View source ↗</a
+                >
+              </div>
+            </div>
+          </article>
+          <article class="card project-card">
+            <div class="project-media project-brand project-brand-darling-nice">
+              <img
+                src="assets/images/projects/Darling-Nice-logo.webp"
+                alt="Darling Nice brand artwork"
+                width="800"
+                height="552"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="project-copy">
+              <span class="eyebrow">Natural products retail e-commerce platform</span>
+              <h3>Darling Nice</h3>
+              <p>An e-commerce rebuild for a retail business.</p>
+              <p class="project-status">In development</p>
+              <p class="stack">
+                Planned stack: React · Vite · Tailwind CSS · Node.js · Express · PostgreSQL · Prisma
+                · Paystack · Cloudinary
+              </p>
+              <p>Full-Stack Developer</p>
+            </div>
+          </article>
+          <article class="card project-card">
+            <div class="project-media project-brand project-brand-seiri">
+              <img
+                src="assets/images/projects/Seiri-logo-dark.webp"
+                alt="Seiri brand artwork"
+                width="800"
+                height="552"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="project-copy">
+              <span class="eyebrow">Restaurant order management system</span>
+              <h3>Seiri</h3>
+              <p>Restaurant order management, bringing orders into one workflow.</p>
+              <p class="project-status">In development</p>
+              <p class="stack">
+                Planned stack: Next.js · TypeScript · Tailwind CSS · Firebase Authentication ·
+                Firestore · Zustand · Framer Motion · Paystack · Vercel
+              </p>
+              <p>Full-Stack Developer</p>
+            </div>
+          </article>
+          <article class="card project-card">
+            <div class="project-media project-brand project-brand-lotu">
+              <img
+                src="assets/images/projects/lotu.webp"
+                alt="Lotu brand artwork"
+                width="800"
+                height="552"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="project-copy">
+              <span class="eyebrow">Artisan and service-provider booking platform</span>
+              <h3>Lotu</h3>
+              <p>A Kentara product in development for booking artisan services.</p>
+              <p class="project-status">In development</p>
+              <p>Full-Stack Developer</p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="section company-wrap" id="entrepreneurship" aria-labelledby="company-title">
+        <div class="container company-layout">
+          <div class="company-copy">
+            <span class="eyebrow">03 / Entrepreneurship</span>
+            <div id="company-logo" class="company-logo">
+              <img
+                src="assets/images/organizations/kentara.webp"
+                alt="Kentara Technologies logo"
+                width="600"
+                height="600"
+                loading="eager"
+                decoding="async"
+                fetchpriority="high"
+              />
+            </div>
+            <h2 id="company-title">Building Kentara.</h2>
+            <p id="company-summary">
+              A software development company building software for growing businesses and developing
+              its own technology products.
+            </p>
+            <div id="company-action">
+              <a
+                class="button"
+                href="https://kentaratech.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Explore Kentara Technologies"
+                >Explore Kentara ↗</a
+              >
+            </div>
+          </div>
+          <div id="company-products">
+            <article class="card product-card">
+              <span class="eyebrow">A Kentara product</span>
+              <h3>Lotu</h3>
+              <p>In development</p>
+              <a
+                class="text-link"
+                href="https://www.kentaratech.com/products.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Learn more about Lotu"
+                >Learn more ↗</a
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section container" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">04 / Technical toolkit</span>
+            <h2 id="skills-title">The tools behind the work.</h2>
+          </div>
+          <p>Hover, focus or tap a category to take a closer look.</p>
+        </div>
+        <div class="skill-grid" id="skill-grid">
+          <article class="card skill-card">
+            <span class="skill-icon" aria-hidden="true">&lt;/&gt;</span>
+            <h3 id="skill-heading-frontend">Frontend Development</h3>
+            <p class="skill-description">Interfaces for the web.</p>
+            <div class="skill-detail" id="skill-detail-frontend">
+              <ul class="technology-list">
+                <li>
+                  <img
+                    src="assets/icons/technologies/html.svg"
+                    alt=""
+                    height="22"
+                    width="22"
+                    loading="lazy"
+                  /><span>HTML</span>
+                </li>
+                <li>
+                  <img
+                    src="assets/icons/technologies/css.svg"
+                    alt=""
+                    height="22"
+                    width="22"
+                    loading="lazy"
+                  /><span>CSS</span>
+                </li>
+                <li>
+                  <img
+                    src="assets/icons/technologies/javascript.svg"
+                    alt=""
+                    height="22"
+                    width="22"
+                    loading="lazy"
+                  /><span>JavaScript</span>
+                </li>
+                <li>
+                  <img
+                    src="assets/icons/technologies/react.svg"
+                    alt=""
+                    height="22"
+                    width="22"
+                    loading="lazy"
+                  /><span>React</span>
+                </li>
+                <li>
+                  <img
+                    src="assets/icons/technologies/nextjs.svg"
+                    alt=""
+                    height="22"
+                    width="22"
+                    loading="lazy"
+                  /><span>Next.js</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+          <article class="card skill-card">
+            <span class="skill-icon" aria-hidden="true">{ }</span>
+            <h3 id="skill-heading-backend">Backend Development</h3>
+            <p class="skill-description">The logic behind the interface.</p>
+            <div class="skill-detail" id="skill-detail-backend">
+              <ul class="technology-list">
+                <li>
+                  <img
+                    src="assets/icons/technologies/nodejs.svg"
+                    alt=""
+                    height="22"
+                    width="22"
+                    loading="lazy"
+                  /><span>Node.js</span>
+                </li>
+                <li>
+                  <img
+                    src="assets/icons/technologies/express.svg"
+                    alt=""
+                    height="22"
+                    width="22"
+                    loading="lazy"
+                  /><span>Express</span>
+                </li>
+                <li>
+                  <img
+                    src="assets/icons/technologies/api.svg"
+                    alt=""
+                    height="22"
+                    width="22"
+                    loading="lazy"
+                  /><span>REST APIs</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+          <article class="card skill-card">
+            <span class="skill-icon" aria-hidden="true">≡</span>
+            <h3 id="skill-heading-databases">Databases</h3>
+            <p class="skill-description">Working with structured information.</p>
+            <div class="skill-detail" id="skill-detail-databases">
+              <ul class="technology-list">
+                <li>
+                  <img
+                    src="assets/icons/technologies/postgresql.svg"
+                    alt=""
+                    height="22"
+                    width="22"
+                    loading="lazy"
+                  /><span>PostgreSQL</span>
+                </li>
+                <li>
+                  <img
+                    src="assets/icons/technologies/mongodb.svg"
+                    alt=""
+                    height="22"
+                    width="22"
+                    loading="lazy"
+                  /><span>MongoDB</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+          <article class="card skill-card">
+            <span class="skill-icon" aria-hidden="true">☁</span>
+            <h3 id="skill-heading-cloud">Cloud</h3>
+            <p class="skill-description">Beyond the local environment.</p>
+            <div class="skill-detail" id="skill-detail-cloud">
+              <ul class="technology-list">
+                <li>
+                  <img
+                    src="assets/icons/technologies/aws.svg"
+                    alt=""
+                    height="22"
+                    width="22"
+                    loading="lazy"
+                  /><span>AWS</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+          <article class="card skill-card">
+            <span class="skill-icon" aria-hidden="true">( )</span>
+            <h3 id="skill-heading-languages">Programming Languages</h3>
+            <p class="skill-description">Languages across the stack.</p>
+            <div class="skill-detail" id="skill-detail-languages">
+              <ul class="technology-list">
+                <li>
+                  <img
+                    src="assets/icons/technologies/python.svg"
+                    alt=""
+                    height="22"
+                    width="22"
+                    loading="lazy"
+                  /><span>Python</span>
+                </li>
+                <li>
+                  <img
+                    src="assets/icons/technologies/javascript.svg"
+                    alt=""
+                    height="22"
+                    width="22"
+                    loading="lazy"
+                  /><span>JavaScript</span>
+                </li>
+                <li>
+                  <img
+                    src="assets/icons/technologies/typescript.svg"
+                    alt=""
+                    height="22"
+                    width="22"
+                    loading="lazy"
+                  /><span>TypeScript</span>
+                </li>
+                <li>
+                  <img
+                    src="assets/icons/technologies/cplusplus.svg"
+                    alt=""
+                    height="22"
+                    width="22"
+                    loading="lazy"
+                  /><span>C++</span>
+                </li>
+                <li>
+                  <img
+                    src="assets/icons/technologies/java.svg"
+                    alt=""
+                    height="22"
+                    width="22"
+                    loading="lazy"
+                  /><span>Java</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+          <article class="card skill-card">
+            <span class="skill-icon" aria-hidden="true">⌘</span>
+            <h3 id="skill-heading-tools">Development Tools &amp; Workflows</h3>
+            <p class="skill-description">Tools for the everyday work.</p>
+            <div class="skill-detail" id="skill-detail-tools">
+              <ul class="technology-list">
+                <li>
+                  <img
+                    src="assets/icons/technologies/git.svg"
+                    alt=""
+                    height="22"
+                    width="22"
+                    loading="lazy"
+                  /><span>Git</span>
+                </li>
+                <li>
+                  <img
+                    src="assets/icons/technologies/github.svg"
+                    alt=""
+                    height="22"
+                    width="22"
+                    loading="lazy"
+                  /><span>GitHub</span>
+                </li>
+                <li>
+                  <img
+                    src="assets/icons/technologies/figma.svg"
+                    alt=""
+                    height="22"
+                    width="22"
+                    loading="lazy"
+                  /><span>Figma</span>
+                </li>
+                <li>
+                  <img
+                    src="assets/icons/technologies/vscode.svg"
+                    alt=""
+                    height="22"
+                    width="22"
+                    loading="lazy"
+                  /><span>VS Code</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section
+        class="section experience container"
+        id="experience"
+        aria-labelledby="experience-title"
+      >
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">05 / Experience &amp; leadership</span>
+            <h2 id="experience-title">Building. Learning. Leading.</h2>
+          </div>
+        </div>
+        <div class="record-list" id="experience-list">
+          <article class="card record">
+            <span class="record-mark" aria-hidden="true"
+              ><img
+                src="assets/images/organizations/kentara.webp"
+                alt=""
+                width="800"
+                height="552"
+                loading="lazy"
+                decoding="async"
+            /></span>
+            <div class="record-content">
+              <h3>Founder &amp; CEO</h3>
+              <p>Kentara Technologies</p>
+              <p class="record-description">
+                Building a software development company and its own technology products.
+              </p>
+              <p class="record-description">September 2026 – Present</p>
+            </div>
+            <a
+              class="text-link"
+              href="https://kentaratech.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit Founder &amp; CEO — Kentara Technologies"
+              >Visit organization ↗</a
+            >
+          </article>
+          <article class="card record">
+            <span class="record-mark" aria-hidden="true"
+              ><img
+                src="assets/icons/technologies/aws.svg"
+                alt=""
+                width="800"
+                height="552"
+                loading="lazy"
+                decoding="async"
+            /></span>
+            <div class="record-content">
+              <h3>AWS Student Builder Group Leader</h3>
+              <p>AWS Student Builder Group, Nile University of Nigeria</p>
+              <p class="record-description">
+                Led the AWS Student Builder Group at Nile University of Nigeria.
+              </p>
+              <p class="record-description">February 2025 – June 2026</p>
+            </div>
+            <a
+              class="text-link"
+              href="http://linktr.ee/aws.sbg.nileuniversity"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit AWS Student Builder Group Leader — AWS Student Builder Group, Nile University of Nigeria"
+              >Visit organization ↗</a
+            >
+          </article>
+        </div>
+      </section>
+      <section class="section education container" id="education" aria-labelledby="education-title">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">06 / Education &amp; credentials</span>
+            <h2 id="education-title">Always a student.</h2>
+          </div>
+        </div>
+        <div class="record-group">
+          <h3 class="group-label">Education</h3>
+          <div class="record-list" id="education-list">
+            <article class="card record">
+              <span class="record-mark" aria-hidden="true"
+                ><img
+                  src="assets/images/credentials/nile-university.svg"
+                  alt=""
+                  width="800"
+                  height="552"
+                  loading="lazy"
+                  decoding="async"
+              /></span>
+              <div class="record-content">
+                <h4>Software Engineering</h4>
+                <p>Nile University of Nigeria</p>
+                <p class="record-description">October 2023 – Expected graduation 2027</p>
+                <div class="record-status">Currently studying</div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="record-group">
+          <h3 class="group-label">Certifications</h3>
+          <div class="record-list" id="credential-list">
+            <article class="card record">
+              <span class="record-mark" aria-hidden="true"
+                ><img
+                  src="assets/images/credentials/aws-cloud-practitioner.webp"
+                  alt=""
+                  width="800"
+                  height="552"
+                  loading="lazy"
+                  decoding="async"
+              /></span>
+              <div class="record-content">
+                <h4>AWS Certified Cloud Practitioner</h4>
+                <p>Amazon Web Services</p>
+                <p class="record-description">September 2025</p>
+                <div class="record-status">Earned</div>
+              </div>
+              <a
+                class="text-link"
+                href="https://www.credly.com/badges/9e9e4942-1663-43b0-8661-19db7bc6861c/linked_in_profile"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Verify AWS Certified Cloud Practitioner — Amazon Web Services"
+                >Verify credential ↗</a
+              >
+            </article>
+            <article class="card record">
+              <span class="record-mark" aria-hidden="true"
+                ><img
+                  src="assets/icons/technologies/aws.svg"
+                  alt=""
+                  width="800"
+                  height="552"
+                  loading="lazy"
+                  decoding="async"
+              /></span>
+              <div class="record-content">
+                <h4>AWS Certified Solutions Architect – Associate</h4>
+                <p>Amazon Web Services</p>
+                <p class="record-description">Working toward certification; not yet earned.</p>
+                <div class="record-status">In progress · not yet earned</div>
+              </div>
+            </article>
+            <article class="card record">
+              <span class="record-mark" aria-hidden="true"
+                ><img
+                  src="assets/images/credentials/nvidia.svg"
+                  alt=""
+                  width="800"
+                  height="552"
+                  loading="lazy"
+                  decoding="async"
+              /></span>
+              <div class="record-content">
+                <h4>NVIDIA Certified Associate — Generative AI and LLMs (NCA-GENL)</h4>
+                <p>NVIDIA</p>
+                <p class="record-description">Working toward certification; not yet earned.</p>
+                <div class="record-status">In progress · not yet earned</div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="record-group">
+          <h3 class="group-label">Achievements / Hackathons</h3>
+          <div class="record-list" id="achievement-list">
+            <article class="card record">
+              <div class="record-content">
+                <h4>Collective Labs Buildathon 1.0</h4>
+                <p>Collective Labs</p>
+                <p class="record-description">
+                  Frontend &amp; UI/UX Team Member. Contributed to the design and frontend
+                  development of a solution addressing a campus problem, including integration with
+                  the team's backend.
+                </p>
+                <p class="record-description">June 2026</p>
+                <div class="record-status">Participant</div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="section connect" id="connect" aria-labelledby="connect-title">
+      <div class="container">
+        <div class="connect-top">
+          <div>
+            <span class="eyebrow">07 / Connect</span>
+            <h2 id="connect-title">Let's stay connected.</h2>
+            <p class="connect-intro">
+              For conversations about software, business and what comes next.
+            </p>
+          </div>
+        </div>
+        <ul class="social-list" id="social-list">
+          <li>
+            <a
+              class="social-item"
+              href="https://www.linkedin.com/in/odosamamwen-enaruero-bb2606342/"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><img
+                src="assets/icons/technologies/linkedin.svg"
+                alt=""
+                width="24"
+                height="24"
+                loading="eager"
+                decoding="async"
+                fetchpriority="high"
+              /><span>LinkedIn</span><span class="arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li>
+            <a
+              class="social-item"
+              href="https://github.com/odena-dev"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><img
+                src="assets/icons/technologies/github.svg"
+                alt=""
+                width="24"
+                height="24"
+                loading="eager"
+                decoding="async"
+                fetchpriority="high"
+              /><span>GitHub</span><span class="arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li>
+            <a
+              class="social-item"
+              href="https://www.instagram.com/odena.dev"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><img
+                src="assets/icons/technologies/instagram.svg"
+                alt=""
+                width="24"
+                height="24"
+                loading="eager"
+                decoding="async"
+                fetchpriority="high"
+              /><span>Instagram</span><span class="arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li>
+            <a class="social-item" href="mailto:odosa@kentaratech.com"
+              ><img
+                src="assets/icons/email.svg"
+                alt=""
+                width="24"
+                height="24"
+                loading="eager"
+                decoding="async"
+                fetchpriority="high"
+              /><span>Email</span><span class="arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li>
+            <a
+              class="social-item"
+              href="https://kentaratech.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><img
+                src="assets/images/organizations/kentara.webp"
+                alt=""
+                width="24"
+                height="24"
+                loading="eager"
+                decoding="async"
+                fetchpriority="high"
+              /><span>Kentara</span><span class="arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+        </ul>
+        <div class="footer-bottom">
+          <a href="#home" class="wordmark" aria-label="odena.dev home">odena<span>.dev</span></a
+          ><span>© <span id="copyright-year">2026</span> Odosa Enaruero</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
