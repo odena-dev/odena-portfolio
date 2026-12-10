@@ -82,3 +82,12 @@
     transform: none;
   }
 }
+
+/* Pair green interaction accents with the retained caramel secondary CTA. */
+.social-item[href]:hover,
+.hero-actions .button:first-child:hover,
+.company-copy .button:hover {
+  background: #e3e8d7;
+  border-color: var(--olive);
+  color: var(--olive);
+}

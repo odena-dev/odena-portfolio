@@ -16,10 +16,13 @@
   --pistachio: #d2dbbf;
   --caramel: #b79775;
   --ink: #433b33;
-  --secondary: #66594c;
+  --secondary: #606052;
   --accent: #795c40;
+  --olive: #59694d;
+  --green-wash: #eef0e6;
+  --education-wash: #f0f2e9;
   --control: #91785e;
-  --line: #d7ccbc;
+  --line: #d0cec0;
   --glass: rgb(248 244 235 / 0.92);
   --heading: 'Space Grotesk', sans-serif;
   --body: 'DM Sans', sans-serif;
@@ -57,12 +60,12 @@ a {
   text-decoration-thickness: 1px;
 }
 a:hover {
-  color: var(--accent);
+  color: var(--olive);
 }
 button:focus-visible,
 a:focus-visible,
 [tabindex='-1']:focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--olive);
   outline-offset: 5px;
 }
 img,

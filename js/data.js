@@ -1,4 +1,4 @@
-// V1.1 owner-confirmed content. Project stacks describe selected technical direction.
+// V1.2 owner-confirmed content. Project stacks describe selected technical direction.
 export const profile = {
   displayName: 'Odosa Enaruero',
   roles: ['Full-Stack Developer', 'Entrepreneur', 'Founder of Kentara'],
@@ -68,7 +68,7 @@ export const projects = [
       'Vercel',
     ],
     contribution: 'Full-Stack Developer',
-    image: 'assets/images/projects/Sakamoto-logo.webp',
+    image: 'assets/images/projects/Sakamoto-logo-transparent.webp',
     imageAlt: 'Sakamoto brand artwork',
     id: 'sakomoto',
     name: 'Sakamoto',
@@ -93,7 +93,7 @@ export const projects = [
       'Cloudinary',
     ],
     contribution: 'Full-Stack Developer',
-    image: 'assets/images/projects/Darling-Nice-logo.webp',
+    image: 'assets/images/projects/Darling-Nice-logo-clean.webp',
     imageAlt: 'Darling Nice brand artwork',
     id: 'darling-nice',
     name: 'Darling Nice',
@@ -118,7 +118,7 @@ export const projects = [
       'Vercel',
     ],
     contribution: 'Full-Stack Developer',
-    image: 'assets/images/projects/Seiri-logo-dark.webp',
+    image: 'assets/images/projects/Seiri-logo-light.webp',
     imageAlt: 'Seiri brand artwork',
     id: 'seiri',
     name: 'Seiri',
@@ -133,7 +133,7 @@ export const projects = [
   {
     technologies: [],
     contribution: 'Full-Stack Developer',
-    image: 'assets/images/projects/lotu.webp',
+    image: 'assets/images/projects/Lotu-logo-transparent.webp',
     imageAlt: 'Lotu brand artwork',
     id: 'lotu',
     name: 'Lotu',
@@ -287,6 +287,7 @@ export const company = {
   products: [
     {
       name: 'Lotu',
+      logo: 'assets/images/organizations/Lotu-logo-transparent.webp',
       status: 'in-development',
       url: 'https://www.kentaratech.com/products.html',
     },
@@ -322,6 +323,7 @@ export const education = [
     date: null,
     status: 'studying',
     logo: 'assets/images/credentials/nile-university.svg',
+    logoLayout: 'wide',
     verificationUrl: null,
     start: 'October 2023',
     end: 'Expected graduation 2027',
@@ -335,7 +337,7 @@ export const credentials = [
     description: null,
     status: 'earned',
     date: 'September 2025',
-    logo: 'assets/images/credentials/aws-cloud-practitioner.webp',
+    logo: 'assets/icons/technologies/aws.svg',
     verificationUrl:
       'https://www.credly.com/badges/9e9e4942-1663-43b0-8661-19db7bc6861c/linked_in_profile',
   },
@@ -367,7 +369,8 @@ export const achievements = [
       "Frontend & UI/UX Team Member. Contributed to the design and frontend development of a solution addressing a campus problem, including integration with the team's backend.",
     status: 'participant',
     date: 'June 2026',
-    logo: null,
+    logo: 'assets/images/credentials/CLBG-logo-transparent.webp',
+    logoLayout: 'wide',
     verificationUrl: null,
   },
 ];

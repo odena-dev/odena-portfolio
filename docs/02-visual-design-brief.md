@@ -62,3 +62,14 @@ Use subtle card elevation (roughly 2–4px), soft shadow, restrained portrait-la
 Preserve the V1 composition and interactions. Balance caramel with muted pistachio in portrait backing, selected outlines/hover states, localized low-opacity ambient gradients and a faint toolkit grid. These localized treatments supersede the earlier blanket gradient restriction. Approximately five subtle portrait accents are approved. Use supplied portrait and brand panels without presenting logos as screenshots. Remove visitor-facing administrative placeholders, omit unavailable links/stacks/dates, and preserve legitimate In development and In progress statuses. Social destinations use recognizable icons with consistent sizing.
 
 The complete latest owner request is preserved in [04-v1.1-refinement.md](04-v1.1-refinement.md) and supersedes conflicting V1.0 requirements above.
+
+
+## V1.2 approved visual refinements
+
+The latest owner request is preserved in [05-v1.2-visual-refinements.md](05-v1.2-visual-refinements.md). Keep all approved content, interaction behavior and SEO. Give caramel and pistachio equal accent importance using accessible olive #59694D, alternating category accents, green links/focus, pale About/education surfaces and soft beige Kentara. Use full-width section surfaces with the same inner content alignment, consistently subtle grain and noninteractive decorations clipped to section boundaries.
+
+Project cards retain alternating editorial order but target roughly 30–35% less desktop height, using 220px contained transparent artwork and content-driven sizing; mobile artwork uses 150px. Do not reduce body text to force height. Supplied replacement artwork is used on transparent surfaces, with a subtle edge shadow for Sakamoto's white lettering rather than a dark filled panel.
+
+Use the same existing official AWS organization SVG in both AWS certification cards, preserving earned/in-progress status and Credly destination. Use the supplied Collective Labs and Lotu product logos. Wide institutional/achievement artwork receives a proportionate wider logo slot rather than squeezing into a 40px square. Missing optional images remain silent neutral fallbacks.
+
+Footer diagnosis: computed V1.1 bounds showed education ending exactly where footer began, with no footer pseudo-element or negative margin overflow. The perceived spill came from 104px of colored footer top padding next to an untinted education section. V1.2 gives education a distinct contained tint, an explicit footer boundary and 72px desktop / 56px mobile footer top padding. Footer/decorative paint is isolated and clipped.

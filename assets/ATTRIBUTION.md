@@ -16,3 +16,7 @@ V1.0 initially had no owner imagery. V1.1 supplied and sourced assets are record
 - Python, TypeScript, C++, Java, Figma and LinkedIn artwork: Devicon MIT, covered by the existing license. AWS issuer artwork reuses the existing local AWS SVG.
 - REST API/email icons are original generic SVG geometry. Social preview is original browser-rendered artwork with approved palette, fonts and owner-supplied portrait.
 - No organization endorsement is implied. No application screenshots or Student Builder Group-specific logo were supplied.
+
+## V1.2 owner-supplied replacements
+
+Current project artwork: `projects/Sakamoto-logo-transparent.webp`, `projects/Darling-Nice-logo-clean.webp`, `projects/Seiri-logo-light.webp`, `projects/Lotu-logo-transparent.webp`. Product logo: `organizations/Lotu-logo-transparent.webp`. Collective Labs logo: `credentials/CLBG-logo-transparent.webp`. Transparent artwork is contained without cropping; files and original color pixels are preserved. Sakamoto's white lettering uses a subtle CSS edge shadow for legibility. Nile's existing official SVG is displayed at a wider natural ratio. Both AWS certification entries now reuse `icons/technologies/aws.svg`; the authentic earned badge files remain stored but are not displayed in those cards.

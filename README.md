@@ -1,13 +1,13 @@
 # odena.dev
 
 Odosa Enaruero's personal portfolio: full-stack development, entrepreneurship and
-the journey of building Kentara Technologies. **V1.1** preserves the approved
-single-page composition while completing content, assets and production metadata.
+the journey of building Kentara Technologies. **V1.2** preserves the approved
+single-page composition while refining accent balance, section surfaces, project proportions and logo visibility.
 
 Production URL: **https://byodena.dev/**. The displayed brand remains **odena.dev**.
 This iteration does not deploy the repository or change external services.
 
-![Current V1.1 desktop preview](docs/preview-desktop.png)
+![Current V1.2 desktop preview](docs/preview-desktop.png)
 
 ## Stack and features
 
@@ -99,8 +99,9 @@ dependencies were installed:
   JavaScript-disabled layouts and missing Intersection Observer passed.
 - Confirmed content, social URLs, project link policy, static/rendered parity,
   credential status, local assets, metadata, syntax and XML/SVG integrity checked.
-- Public destinations returned HTTP 200 after redirects except LinkedIn (999,
-  automated-access restriction). Manual LinkedIn profile verification remains.
+- V1.1 public-destination checks returned HTTP 200 after redirects except LinkedIn (999,
+  automated-access restriction). V1.2 rechecked Credly successfully (HTTP 200). Manual
+  LinkedIn profile verification remains.
 - The current desktop/mobile page and original sharing artwork were visually inspected.
 
 Lighthouse, native zoom, manual screen-reader testing, Safari/Firefox and physical
@@ -118,18 +119,27 @@ After explicit deployment authorization, verify the uploaded assets, HTTPS, doma
 redirects, crawler metadata and social preview in production. No commit, push,
 deployment or DNS changes were performed in this iteration.
 
-## Optional remaining assets and review
+## V1.2 refinements and remaining review
 
-No required content is blocked by an administrative placeholder. Project brand
-artwork is used intentionally; application screenshots were not supplied. Optional
-future screenshot paths:
+Pistachio/olive accents now balance caramel across section tints, icons, borders, focus
+and hover states. Section grain is consistent and decorations are clipped and
+noninteractive. Project artwork is transparent and contained on neutral surfaces;
+compact desktop cards retain all content and links. At 1440px, measured card heights
+changed from 446/414/446/414px to 304/290/290/290px (approximately 30–35% shorter). The two AWS certifications use
+the same organization logo, while Nile and Collective Labs use wider logo slots.
+The supplied Lotu logo appears in its product card. Footer top padding is reduced
+and its background has an explicit boundary next to the tinted education section.
 
-- `assets/images/projects/sakamoto.webp`
-- `assets/images/projects/darling-nice.webp`
-- `assets/images/projects/seiri.webp`
-- `assets/images/projects/lotu-screenshot.webp` (the supplied logo derivative is `lotu.webp`)
+The full current visual request is in `docs/05-v1.2-visual-refinements.md`; the visual
+brief records approved refinements without deleting earlier documentation.
 
-Student Builder Group-specific artwork is optional at
-`assets/images/organizations/aws-sbg.svg`; current experience uses authentic AWS
-issuer/technology artwork. Review LinkedIn manually and perform production/browser
-checks before release. The README preview should be refreshed after future visual changes.
+All requested V1.2 logos/replacement artwork are supplied and integrated. Optional
+future application screenshots may use `assets/images/projects/sakamoto.webp`,
+`darling-nice.webp`, `seiri.webp` and `lotu-screenshot.webp` in that directory.
+Current artwork is branding, not screenshots. Student Builder Group-specific artwork
+is optional at `assets/images/organizations/aws-sbg.svg`; authentic AWS artwork is
+already used. Keep actual image paths in data aligned with files supplied by the owner.
+
+Perform personal review and remaining real-device/browser checks before release.
+The current desktop preview is an inspected local capture. No commit, push or
+deployment was performed.

@@ -164,7 +164,10 @@ function renderSkill(item) {
 }
 
 function renderRecord(item, headingLevel = 'h4') {
-  const card = element('article', 'card record');
+  const card = element(
+    'article',
+    item.logoLayout === 'wide' ? 'card record record-wide' : 'card record',
+  );
   const issuer = item.organization || item.issuer;
   const initials =
     issuer?.includes('AWS') || issuer?.includes('Amazon')
@@ -174,7 +177,10 @@ function renderRecord(item, headingLevel = 'h4') {
           .map((word) => word[0])
           .slice(0, 2)
           .join('') || '—';
-  const mark = element('span', 'record-mark');
+  const mark = element(
+    'span',
+    item.logoLayout === 'wide' ? 'record-mark record-mark-wide' : 'record-mark',
+  );
   mark.setAttribute('aria-hidden', 'true');
   mark.append(image(item.logo, '', element('span', '', initials)));
   const content = element('div', 'record-content');
@@ -393,9 +399,12 @@ const companyLink = link('Explore Kentara ↗', company.url, 'button', `Explore 
 document.getElementById('company-action').replaceChildren(companyLink || element('span'));
 replaceCollection('company-products', company.products, (item) => {
   const card = element('article', 'card product-card');
+  const heading = element('div', 'product-heading');
+  if (item.logo) heading.append(image(item.logo, `${item.name} logo`, element('span'), true));
+  heading.append(element('h3', '', item.name));
   card.append(
     element('span', 'eyebrow', 'A Kentara product'),
-    element('h3', '', item.name),
+    heading,
     element('p', '', statusLabels[item.status] || ''),
   );
   card.append(
