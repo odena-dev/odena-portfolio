@@ -341,15 +341,7 @@ export const credentials = [
     verificationUrl:
       'https://www.credly.com/badges/9e9e4942-1663-43b0-8661-19db7bc6861c/linked_in_profile',
   },
-  {
-    title: 'AWS Certified Solutions Architect – Associate',
-    issuer: 'Amazon Web Services',
-    description: 'Working toward certification; not yet earned.',
-    status: 'in-progress',
-    date: null,
-    logo: 'assets/icons/technologies/aws.svg',
-    verificationUrl: null,
-  },
+
   {
     title: 'NVIDIA Certified Associate — Generative AI and LLMs (NCA-GENL)',
     issuer: 'NVIDIA',
